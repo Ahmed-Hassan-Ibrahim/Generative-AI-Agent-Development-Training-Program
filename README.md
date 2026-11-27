@@ -8,7 +8,7 @@ Track the completion of each week's tasks using the checklist below.
 
 - [x] **W1 – Python Foundations**
 - [x] **W2 – The Generative AI Landscape**
-- [ ] **W3 – Generative AI for the Developer**
+- [x] **W3 – Generative AI for the Developer**
 - [ ] **W4 – AI-Assisted Coding**
 - [ ] **W5 – Building Gen-AI Powered Apps**
 - [ ] **W7 – Agent Foundations**
